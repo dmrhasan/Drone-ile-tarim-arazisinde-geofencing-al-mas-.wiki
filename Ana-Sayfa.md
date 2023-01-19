@@ -25,6 +25,8 @@ Tüm bileşenler, drone’un herhangi bir yönde uçabilmesi, manevra kabiliyeti
 
 ![](https://r.resimlink.com/46IjQJ.png)
 
+![](https://r.resimlink.com/hofQ0EB.png)
+
 ## Olumsuz yanları
 
 Drone kullanımını sınırlayan en büyük dezavantaj pil süresinin yetersiz olmasıdır. Drone pillerinin kullanım süresi genel olarak 20-50 dakika arasında değişmektedir. Pil sorununun çözümü için enerjisini kablolu kullanım ile sağlayan drone’lar geliştirilmiştir. Bu kullanımlarında da kabloların elektrik tellerine veya ağaç gibi çevredeki engellere takılması gibi sorunlar yaşanabilmektedir. 
