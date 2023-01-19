@@ -43,6 +43,7 @@ Sapma hareketinde ise pervane çiftlerinin hızlarının değiştirilmesiyle dro
 
 ##Drone ile Kullanılabilen Kamera ve Sensörler
 
+
 ![](https://r.resimlink.com/4VeJBQ.png)
 
 ## Sensör Özellikleri
