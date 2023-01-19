@@ -156,5 +156,11 @@ Kullanılan KOD dizisi
     }
     }
 
+
+Buradan alınan veriler Google Earth içe aktar sekmesinden kst formatına çevirilerek google da gösterilebilir.
+
+![](https://r.resimlink.com/RhH19.jpg)
+
 ![](https://r.resimlink.com/HcJjIg1yav4Z.png)
+
 
