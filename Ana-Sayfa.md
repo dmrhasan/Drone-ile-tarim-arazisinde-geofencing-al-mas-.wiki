@@ -51,15 +51,16 @@ Aşağıda DJI drone üzerinden toplanan verilerin c# ile yazmış olduğumuz to
 
 ![](https://r.resimlink.com/_pfG3lkz7.png)
 
+Kullanılan KOD dizisi
 
     using System;
     using System.IO;
     using System.Linq;
 
-    namespace ConsoleApplication
-   {
-    class Program
-    {
+     namespace ConsoleApplication
+     {
+     class Program
+     {
         static void Main(string[] args)
         {
             Console.Write("Lütfen seçilecek sütunların numaralarını virgülle ayırarak girin:");
@@ -98,3 +99,6 @@ Aşağıda DJI drone üzerinden toplanan verilerin c# ile yazmış olduğumuz to
         }
     }
     }
+
+![](https://r.resimlink.com/HcJjIg1yav4Z.png)
+
