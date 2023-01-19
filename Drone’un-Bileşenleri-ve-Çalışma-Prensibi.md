@@ -1,3 +1,0 @@
-Drone’un temel bileşenleri mekanik ve elektronik bileşenler olmak üzere ikiye ayrılmakta olup, bu bileşenler aşağıda gösterilmiştir.
-Tüm bileşenler, drone’un herhangi bir yönde uçabilmesi, manevra kabiliyeti ve stabilitesinin sağlanması, düşük hızlarda uçabilmesi gibi birçok yönden sağladığı avantajlar ile drone’un daha hızlı, ekonomik ve daha verimli çalışmasını sağlamaktadır. 
-![](https://r.resimlink.com/uyvKlo.png)
