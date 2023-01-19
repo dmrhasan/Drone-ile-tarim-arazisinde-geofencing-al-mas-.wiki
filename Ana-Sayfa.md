@@ -52,12 +52,12 @@ Aşağıda DJI drone üzerinden toplanan verilerin c# ile yazmış olduğumuz to
 ![](https://r.resimlink.com/_pfG3lkz7.png)
 
 
-using System;
-using System.IO;
-using System.Linq;
+    using System;
+    using System.IO;
+    using System.Linq;
 
-namespace ConsoleApplication
-{
+    namespace ConsoleApplication
+   {
     class Program
     {
         static void Main(string[] args)
@@ -97,4 +97,4 @@ namespace ConsoleApplication
             Console.ReadKey();
         }
     }
-}
+    }
