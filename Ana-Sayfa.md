@@ -1,6 +1,6 @@
 #
-
 Bu projede tarımda drone kullanımının amaçları ve arazinin sınırlarının geofencing yöntemiyle nasıl haritada gösterileceği anlatılacaktır.
+
 
 Tarım, yaşamın sürdürebilmesi için hayati bir faaliyet alanı olmakla birlikte, tarım dışı diğer sektörlere hammadde sağlaması, milli gelir ve istihdama katkısı nedeniyle de stratejik bir faaliyet alanıdır. 
 Teknolojinin hızla gelişmesiyle ortaya çıkan yeni teknikler veya cihazların tarımda kullanılması tarımsal uygulamaların daha kolay ve etkin yapılabilmesini sağlamaktadır. 
@@ -17,5 +17,10 @@ Sensörler, GPS, atalet ölçüm birimleri ve diğer donanımların daha fazla b
 Bu teknoloji, İHA'ların altyapı bakım, tarım, madencilik, acil durum müdahalesi, kargo teslimi vb. uygulamalarla ölçü olarak metre altındaki gerçek büyüklüklerde ve otonom olarak denetleme, haritalama, araştırma ve taşımaya kadar uzanan bir yelpazede olmasını sağlamaktadır.
 
 ![](https://www.webtekno.com/images/editor/default/0003/38/80b42fec1ebe5b60d44afbc3dd11724db5e3285f.jpeg)
+
+## Dronların Temel bileşenleri
+Drone’un temel bileşenleri mekanik ve elektronik bileşenler olmak üzere ikiye ayrılmakta olup, bu bileşenler aşağıda gösterilmiştir.
+Tüm bileşenler, drone’un herhangi bir yönde uçabilmesi, manevra kabiliyeti ve stabilitesinin sağlanması, düşük hızlarda uçabilmesi gibi birçok yönden sağladığı avantajlar ile drone’un daha hızlı, ekonomik ve daha verimli çalışmasını sağlamaktadır. 
+![](https://r.resimlink.com/uyvKlo.png)
 
 
