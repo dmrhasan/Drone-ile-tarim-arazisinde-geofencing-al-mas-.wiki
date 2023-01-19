@@ -52,3 +52,49 @@ Aşağıda DJI drone üzerinden toplanan verilerin c# ile yazmış olduğumuz to
 ![](https://r.resimlink.com/_pfG3lkz7.png)
 
 
+using System;
+using System.IO;
+using System.Linq;
+
+namespace ConsoleApplication
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Lütfen seçilecek sütunların numaralarını virgülle ayırarak girin:");
+            var input = Console.ReadLine();
+
+            // Girdiyi virgülle parçala ve tamsayı dizisine dönüştür
+            var columnsToSelect = input.Split(',').Select(int.Parse).ToArray();
+
+            // CSV dosyasını oku
+            using (var reader = new StreamReader("input.csv"))
+            {
+                // Yeni CSV dosyası oluştur
+                using (var writer = new StreamWriter("output.csv"))
+                {
+                    while (!reader.EndOfStream)
+                    {
+                        var line = reader.ReadLine().Replace(".", string.Empty);
+                        var values = line.Split(';');
+                        var modifiedValues = values.Select(val =>
+                        {
+                            if (val.Length > 1)
+                            {
+                                val = val.Insert(2, ".");
+                            }
+                            return val;
+                        }).ToArray();
+
+                        var selectedColumns = columnsToSelect.Select(i => modifiedValues[i]);
+                        // Sadece seçilen sütunları yaz
+                        writer.WriteLine(string.Join(",", selectedColumns));
+                    }
+                    Console.WriteLine("Lokasyon Dosyası Hazır :)");
+                }
+            }
+            Console.ReadKey();
+        }
+    }
+}
