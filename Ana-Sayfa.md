@@ -23,4 +23,32 @@ Drone’un temel bileşenleri mekanik ve elektronik bileşenler olmak üzere iki
 Tüm bileşenler, drone’un herhangi bir yönde uçabilmesi, manevra kabiliyeti ve stabilitesinin sağlanması, düşük hızlarda uçabilmesi gibi birçok yönden sağladığı avantajlar ile drone’un daha hızlı, ekonomik ve daha verimli çalışmasını sağlamaktadır. 
 ![](https://r.resimlink.com/uyvKlo.png)
 
+![](https://r.resimlink.com/46IjQJ.png)
+
+## Olumsuz yanları
+
+Drone kullanımını sınırlayan en büyük dezavantaj pil süresinin yetersiz olmasıdır. Drone pillerinin kullanım süresi genel olarak 20-50 dakika arasında değişmektedir. Pil sorununun çözümü için enerjisini kablolu kullanım ile sağlayan drone’lar geliştirilmiştir. Bu kullanımlarında da kabloların elektrik tellerine veya ağaç gibi çevredeki engellere takılması gibi sorunlar yaşanabilmektedir. 
+Ayrıca drone’un havada şarj edilerek kullanım süresinin uzatılmasına yönelik sistemler üzerinde çalışmalar devam etmektedir. Bu sistemler de oluşturulan şarj kulelerinde indüksiyonlu bobin ile alternatif elektromanyetik bir alan oluşturulmakta ve drone üzerinde bulunan ikinci bir bobin ile de pil şarj edilmektedir. 
+
+##GPS Teknolojisi ile Rota Oluşturma
+
+Gelişmekte olan teknoloji ile birlikte hayatımızda her geçen gün daha fazla konum tabanlı uygulamalar önem kazanmaktadır. 
+Nesne takibi, havacılık sanayi, savunma sanayi, marketing uygulamaları ve çok daha fazlası konum tabanlı uygulamalara örnek olarak verebiliriz. Bu uygulamaların arka planında bulunan GPS teknoloji dünya üzerinde herhangi bir koordinat üzerinde bulunan kişi ve nesnelerin konumunun yüksek doğruluk payı ile belirlenmesi amacıyla üretilmiş modüllerdir. 
+Temelde GPS modülleri, GPS uyduları ile haberleşerek GPS uydularından gelen yer ve zaman bilgilerini çekmektedir. Ayrıca GPS modülleri GPS uydularından gelen bir tür radyo sinyalini alıp yorumlayarak yer belirlenmesini gerçekleştirirler. 
+
+## Yöntem
+
+Bu projede DJI drone ile yapılan uçuşta realtime olarak alınan birden fazla veri içerisinde GPS Enlem ve Boylam verilerinin işlenerek Google harita servisi üzerinde drone rotasını göstermeyi hedefledik.
+
+##1. Adım
+Veri DJI Asistant 2 uygulaması aracılığıyla cihaz üerinden CSV formatında aldık.
+DJI drone uçuş esnasında çok fazla bilgiyi bir arada tutan log dosyası oluşturur. Veriyi DJI Asistant uygulaması aracılığıyla aldık. Biz bu log dosyası içerisinde OSD.latitude ve OSD.longitude sütunlarında verileri düzenleyerek yeniden bir CSV dosyası oluşturduk. Oluşturulan bu csv dosyasını Google Earth aktarmak için kml dosyası formatına çevirerek anlık olarak toplanan lokasyon verilerini harita veya uydu görünümünde gösterdik.
+
+Aşağıda DJI drone üzerinden toplanan verilerin c# ile yazmış olduğumuz tools ile işlenerek yeniden csv olarak paketlenmesi işlemini inceleyebiliriz.
+
+
+![](https://r.resimlink.com/Jz8DQx.png)
+
+![](https://r.resimlink.com/_pfG3lkz7.png)
+
 
